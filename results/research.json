@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 16:30 UTC",
+ "generated": "2026-12-02 21:55 UTC",
  "costs": {
   "fee": 0.007,
   "slippage": 0.003,
@@ -27,58 +27,58 @@
   "metrics": {
    "strategy": {
     "start": "2021-04-11",
-    "end": "2026-11-30",
+    "end": "2026-12-01",
     "years": 5.64,
     "final_multiple": 6.771691,
     "total_return": 5.771691,
-    "cagr": 0.403742,
-    "vol": 0.501446,
-    "sharpe": 0.925749,
-    "sortino": 1.072651,
+    "cagr": 0.403512,
+    "vol": 0.501324,
+    "sharpe": 0.925524,
+    "sortino": 1.072131,
     "max_dd": -0.481534,
-    "calmar": 0.83845,
-    "time_in_market": 0.648544,
-    "avg_exposure": 0.479153,
+    "calmar": 0.837971,
+    "time_in_market": 0.648229,
+    "avg_exposure": 0.47892,
     "trades": 116,
-    "trades_per_year": 20.567476,
+    "trades_per_year": 20.557496,
     "cost_drag": 0.345423,
     "worst_day": -0.24715
    },
    "equal": {
     "start": "2021-04-11",
-    "end": "2026-11-30",
+    "end": "2026-12-01",
     "years": 5.64,
     "final_multiple": 4.04378,
     "total_return": 3.04378,
-    "cagr": 0.281112,
-    "vol": 0.4575,
-    "sharpe": 0.769337,
-    "sortino": 0.87379,
+    "cagr": 0.280958,
+    "vol": 0.457389,
+    "sharpe": 0.76915,
+    "sortino": 0.873366,
     "max_dd": -0.487076,
-    "calmar": 0.577141,
-    "time_in_market": 0.648544,
-    "avg_exposure": 0.486489,
+    "calmar": 0.576824,
+    "time_in_market": 0.648229,
+    "avg_exposure": 0.486253,
     "trades": 93,
-    "trades_per_year": 16.489442,
+    "trades_per_year": 16.481441,
     "cost_drag": 0.224795,
     "worst_day": -0.187681
    },
    "buy_hold": {
     "start": "2021-04-11",
-    "end": "2026-11-30",
+    "end": "2026-12-01",
     "years": 5.64,
-    "final_multiple": 1.441344,
-    "total_return": 0.441344,
-    "cagr": 0.066966,
-    "vol": 0.793807,
-    "sharpe": 0.482111,
-    "sortino": 0.69124,
+    "final_multiple": 1.440915,
+    "total_return": 0.440915,
+    "cagr": 0.066876,
+    "vol": 0.793615,
+    "sharpe": 0.481927,
+    "sortino": 0.690817,
     "max_dd": -0.907265,
-    "calmar": 0.07381,
+    "calmar": 0.073711,
     "time_in_market": 0.999515,
     "avg_exposure": 1.007062,
     "trades": 1,
-    "trades_per_year": 0.177306,
+    "trades_per_year": 0.17722,
     "cost_drag": 0.009999,
     "worst_day": -0.298506
    }
@@ -772,7 +772,7 @@
     "2026-11-23",
     "2026-11-26",
     "2026-11-29",
-    "2026-11-30"
+    "2026-12-01"
    ],
    "strategy": [
     99.0,
@@ -2842,7 +2842,7 @@
     145.1872,
     143.2128,
     142.8952,
-    144.1344
+    144.0915
    ]
   },
   "drawdown": {
@@ -4914,10 +4914,10 @@
     -66.26,
     -66.71,
     -66.79,
-    -66.5
+    -66.51
    ]
   },
-  "avg_cash": 0.520847,
+  "avg_cash": 0.52108,
   "yearly": [
    {
     "year": 2021,
@@ -4952,7 +4952,7 @@
    {
     "year": 2026,
     "strategy": -0.186319,
-    "buy_hold": -0.403987,
+    "buy_hold": -0.404164,
     "partial": true
    }
   ]
@@ -4975,44 +4975,44 @@
     "Mellom grensene beholdes posisjonen (hindrer frem-og-tilbake-handler)."
    ],
    "data_start": "2014-09-17",
-   "data_end": "2026-11-30",
+   "data_end": "2026-12-01",
    "eval_start": "2015-09-18",
    "metrics": {
     "strategy": {
      "start": "2015-09-18",
-     "end": "2026-11-30",
-     "years": 11.2,
+     "end": "2026-12-01",
+     "years": 11.21,
      "final_multiple": 491.377303,
      "total_return": 490.377303,
-     "cagr": 0.738739,
-     "vol": 0.517736,
-     "sharpe": 1.325301,
-     "sortino": 1.450717,
+     "cagr": 0.738504,
+     "vol": 0.517674,
+     "sharpe": 1.325138,
+     "sortino": 1.450363,
      "max_dd": -0.660747,
-     "calmar": 1.118036,
-     "time_in_market": 0.610948,
-     "avg_exposure": 0.610948,
+     "calmar": 1.11768,
+     "time_in_market": 0.610799,
+     "avg_exposure": 0.610799,
      "trades": 38,
-     "trades_per_year": 3.391862,
+     "trades_per_year": 3.391033,
      "cost_drag": 0.38,
      "worst_day": -0.187411
     },
     "buy_hold": {
      "start": "2015-09-18",
-     "end": "2026-11-30",
-     "years": 11.2,
-     "final_multiple": 252.98981,
-     "total_return": 251.98981,
-     "cagr": 0.638701,
-     "vol": 0.655605,
-     "sharpe": 1.082894,
-     "sortino": 1.455724,
+     "end": "2026-12-01",
+     "years": 11.21,
+     "final_multiple": 253.354925,
+     "total_return": 252.354925,
+     "cagr": 0.638715,
+     "vol": 0.655525,
+     "sharpe": 1.082958,
+     "sortino": 1.455632,
      "max_dd": -0.83399,
-     "calmar": 0.765838,
+     "calmar": 0.765854,
      "time_in_market": 0.999756,
      "avg_exposure": 0.999756,
      "trades": 1,
-     "trades_per_year": 0.08926,
+     "trades_per_year": 0.089238,
      "cost_drag": 0.01,
      "worst_day": -0.371695
     }
@@ -5020,42 +5020,42 @@
    "periods": {
     "full": {
      "start": "2015-09-18",
-     "end": "2026-11-30",
+     "end": "2026-12-01",
      "strategy": {
       "start": "2015-09-18",
-      "end": "2026-11-30",
-      "years": 11.2,
+      "end": "2026-12-01",
+      "years": 11.21,
       "final_multiple": 491.377303,
       "total_return": 490.377303,
-      "cagr": 0.738739,
-      "vol": 0.517736,
-      "sharpe": 1.325301,
-      "sortino": 1.450717,
+      "cagr": 0.738504,
+      "vol": 0.517674,
+      "sharpe": 1.325138,
+      "sortino": 1.450363,
       "max_dd": -0.660747,
-      "calmar": 1.118036,
-      "time_in_market": 0.610948,
-      "avg_exposure": 0.610948,
+      "calmar": 1.11768,
+      "time_in_market": 0.610799,
+      "avg_exposure": 0.610799,
       "trades": 38,
-      "trades_per_year": 3.391862,
+      "trades_per_year": 3.391033,
       "cost_drag": 0.38,
       "worst_day": -0.187411
      },
      "buy_hold": {
       "start": "2015-09-18",
-      "end": "2026-11-30",
-      "years": 11.2,
-      "final_multiple": 252.98981,
-      "total_return": 251.98981,
-      "cagr": 0.638701,
-      "vol": 0.655605,
-      "sharpe": 1.082894,
-      "sortino": 1.455724,
+      "end": "2026-12-01",
+      "years": 11.21,
+      "final_multiple": 253.354925,
+      "total_return": 252.354925,
+      "cagr": 0.638715,
+      "vol": 0.655525,
+      "sharpe": 1.082958,
+      "sortino": 1.455632,
       "max_dd": -0.83399,
-      "calmar": 0.765838,
+      "calmar": 0.765854,
       "time_in_market": 0.999756,
       "avg_exposure": 0.999756,
       "trades": 1,
-      "trades_per_year": 0.08926,
+      "trades_per_year": 0.089238,
       "cost_drag": 0.01,
       "worst_day": -0.371695
      }
@@ -5104,42 +5104,42 @@
     },
     "holdout": {
      "start": "2024-10-16",
-     "end": "2026-11-30",
+     "end": "2026-12-01",
      "strategy": {
       "start": "2024-10-16",
-      "end": "2026-11-30",
-      "years": 2.12,
+      "end": "2026-12-01",
+      "years": 2.13,
       "final_multiple": 1.067636,
       "total_return": 0.067636,
-      "cagr": 0.031284,
-      "vol": 0.298957,
-      "sharpe": 0.251658,
-      "sortino": 0.279583,
+      "cagr": 0.031243,
+      "vol": 0.298764,
+      "sharpe": 0.251497,
+      "sortino": 0.279224,
       "max_dd": -0.313072,
-      "calmar": 0.099926,
-      "time_in_market": 0.530928,
-      "avg_exposure": 0.530928,
+      "calmar": 0.099795,
+      "time_in_market": 0.530245,
+      "avg_exposure": 0.530245,
       "trades": 10,
-      "trades_per_year": 4.70683,
+      "trades_per_year": 4.700772,
       "cost_drag": 0.1,
       "worst_day": -0.095952
      },
      "buy_hold": {
       "start": "2024-10-16",
-      "end": "2026-11-30",
-      "years": 2.12,
-      "final_multiple": 0.871734,
-      "total_return": -0.128266,
-      "cagr": -0.062568,
-      "vol": 0.443184,
-      "sharpe": 0.075251,
-      "sortino": 0.111119,
+      "end": "2026-12-01",
+      "years": 2.13,
+      "final_multiple": 0.872992,
+      "total_return": -0.127008,
+      "cagr": -0.061854,
+      "vol": 0.442899,
+      "sharpe": 0.076733,
+      "sortino": 0.113234,
       "max_dd": -0.5306,
-      "calmar": -0.117919,
-      "time_in_market": 0.998711,
-      "avg_exposure": 0.998711,
+      "calmar": -0.116574,
+      "time_in_market": 0.998713,
+      "avg_exposure": 0.998713,
       "trades": 1,
-      "trades_per_year": 0.470683,
+      "trades_per_year": 0.470077,
       "cost_drag": 0.01,
       "worst_day": -0.141299
      }
@@ -6511,7 +6511,7 @@
      "2026-11-22",
      "2026-11-25",
      "2026-11-28",
-     "2026-11-30"
+     "2026-12-01"
     ],
     "strategy": [
      100.0,
@@ -9245,7 +9245,7 @@
      25990.0368,
      25657.008,
      25207.943,
-     25298.981
+     25335.4925
     ]
    },
    "drawdown": {
@@ -11981,42 +11981,42 @@
      -50.97,
      -51.6,
      -52.45,
-     -52.28
+     -52.21
     ]
    },
    "cost_sensitivity": [
     {
      "cost": 0.005,
-     "cagr": 0.768705,
-     "sharpe": 1.360083,
+     "cagr": 0.768459,
+     "sharpe": 1.359916,
      "max_dd": -0.646795,
      "final_multiple": 595.05179
     },
     {
      "cost": 0.01,
-     "cagr": 0.738739,
-     "sharpe": 1.325301,
+     "cagr": 0.738504,
+     "sharpe": 1.325138,
      "max_dd": -0.660747,
      "final_multiple": 491.377303
     },
     {
      "cost": 0.015,
-     "cagr": 0.709133,
-     "sharpe": 1.290292,
+     "cagr": 0.708909,
+     "sharpe": 1.290133,
      "max_dd": -0.674215,
      "final_multiple": 405.372662
     },
     {
      "cost": 0.02,
-     "cagr": 0.679884,
-     "sharpe": 1.255091,
+     "cagr": 0.679671,
+     "sharpe": 1.254937,
      "max_dd": -0.687212,
      "final_multiple": 334.093922
     },
     {
      "cost": 0.03,
-     "cagr": 0.622448,
-     "sharpe": 1.184253,
+     "cagr": 0.622256,
+     "sharpe": 1.184108,
      "max_dd": -0.711852,
      "final_multiple": 226.257821
     }
@@ -12024,20 +12024,20 @@
    "lag_sensitivity": [
     {
      "lag_days": 1,
-     "cagr": 0.738739,
-     "sharpe": 1.325301,
+     "cagr": 0.738504,
+     "sharpe": 1.325138,
      "max_dd": -0.660747
     },
     {
      "lag_days": 2,
-     "cagr": 0.700112,
-     "sharpe": 1.288765,
+     "cagr": 0.699892,
+     "sharpe": 1.288607,
      "max_dd": -0.657302
     },
     {
      "lag_days": 3,
-     "cagr": 0.637939,
-     "sharpe": 1.212511,
+     "cagr": 0.637742,
+     "sharpe": 1.212362,
      "max_dd": -0.711622
     }
    ],
@@ -12061,53 +12061,53 @@
     ],
     "cagr": [
      [
-      0.533105,
-      0.631169,
-      0.682865,
-      0.681587,
-      0.6584
+      0.532945,
+      0.630974,
+      0.682651,
+      0.681373,
+      0.658196
      ],
      [
-      0.771441,
-      0.763534,
-      0.750196,
-      0.789861,
-      0.753825
+      0.771193,
+      0.76329,
+      0.749957,
+      0.789607,
+      0.753584
      ],
      [
-      0.700273,
-      0.712467,
-      0.738739,
-      0.688499,
-      0.692683
+      0.700053,
+      0.712242,
+      0.738504,
+      0.688283,
+      0.692465
      ],
      [
-      0.665592,
-      0.63124,
-      0.66154,
-      0.658654,
-      0.627728
+      0.665385,
+      0.631045,
+      0.661334,
+      0.658449,
+      0.627534
      ],
      [
-      0.534669,
-      0.58265,
-      0.612076,
-      0.632853,
-      0.630277
+      0.534508,
+      0.582472,
+      0.611888,
+      0.632658,
+      0.630082
      ],
      [
-      0.5536,
-      0.540103,
-      0.580307,
-      0.562941,
-      0.54685
+      0.553433,
+      0.539941,
+      0.58013,
+      0.56277,
+      0.546685
      ]
     ],
     "current": [
      150,
      0.02
     ],
-    "buy_hold_cagr": 0.638701
+    "buy_hold_cagr": 0.638715
    },
    "yearly": [
     {
@@ -12179,13 +12179,13 @@
     {
      "year": 2026,
      "strategy": -0.126084,
-     "buy_hold": -0.319661,
+     "buy_hold": -0.318679,
      "partial": true
     }
    ],
    "years_beaten": 4,
    "years_total": 10,
-   "prob_beats": 0.6785
+   "prob_beats": 0.6765
   },
   {
    "symbol": "ETH-USD",
@@ -12206,44 +12206,44 @@
     "Signalet sjekkes bare ved døgnslutt søndag (00:00 UTC natt til mandag); resten av uken beholdes posisjonen."
    ],
    "data_start": "2017-11-09",
-   "data_end": "2026-11-30",
+   "data_end": "2026-12-01",
    "eval_start": "2018-11-10",
    "metrics": {
     "strategy": {
      "start": "2018-11-10",
-     "end": "2026-11-30",
+     "end": "2026-12-01",
      "years": 8.06,
      "final_multiple": 22.695492,
      "total_return": 21.695492,
-     "cagr": 0.473272,
-     "vol": 0.481914,
-     "sharpe": 1.043263,
-     "sortino": 1.152197,
+     "cagr": 0.473078,
+     "vol": 0.481832,
+     "sharpe": 1.043085,
+     "sortino": 1.151805,
      "max_dd": -0.467425,
-     "calmar": 1.012511,
-     "time_in_market": 0.599388,
-     "avg_exposure": 0.446023,
+     "calmar": 1.012096,
+     "time_in_market": 0.599185,
+     "avg_exposure": 0.445871,
      "trades": 131,
-     "trades_per_year": 16.258155,
+     "trades_per_year": 16.252632,
      "cost_drag": 0.422209,
      "worst_day": -0.188605
     },
     "buy_hold": {
      "start": "2018-11-10",
-     "end": "2026-11-30",
+     "end": "2026-12-01",
      "years": 8.06,
-     "final_multiple": 7.746768,
-     "total_return": 6.746768,
-     "cagr": 0.289279,
-     "vol": 0.803456,
-     "sharpe": 0.722615,
-     "sortino": 0.997349,
+     "final_multiple": 7.740147,
+     "total_return": 6.740147,
+     "cagr": 0.289031,
+     "vol": 0.80332,
+     "sharpe": 0.72236,
+     "sortino": 0.996907,
      "max_dd": -0.793512,
-     "calmar": 0.364556,
+     "calmar": 0.364243,
      "time_in_market": 0.99966,
      "avg_exposure": 0.99966,
      "trades": 1,
-     "trades_per_year": 0.124108,
+     "trades_per_year": 0.124066,
      "cost_drag": 0.01,
      "worst_day": -0.423472
     }
@@ -12251,42 +12251,42 @@
    "periods": {
     "full": {
      "start": "2018-11-10",
-     "end": "2026-11-30",
+     "end": "2026-12-01",
      "strategy": {
       "start": "2018-11-10",
-      "end": "2026-11-30",
+      "end": "2026-12-01",
       "years": 8.06,
       "final_multiple": 22.695492,
       "total_return": 21.695492,
-      "cagr": 0.473272,
-      "vol": 0.481914,
-      "sharpe": 1.043263,
-      "sortino": 1.152197,
+      "cagr": 0.473078,
+      "vol": 0.481832,
+      "sharpe": 1.043085,
+      "sortino": 1.151805,
       "max_dd": -0.467425,
-      "calmar": 1.012511,
-      "time_in_market": 0.599388,
-      "avg_exposure": 0.446023,
+      "calmar": 1.012096,
+      "time_in_market": 0.599185,
+      "avg_exposure": 0.445871,
       "trades": 131,
-      "trades_per_year": 16.258155,
+      "trades_per_year": 16.252632,
       "cost_drag": 0.422209,
       "worst_day": -0.188605
      },
      "buy_hold": {
       "start": "2018-11-10",
-      "end": "2026-11-30",
+      "end": "2026-12-01",
       "years": 8.06,
-      "final_multiple": 7.746768,
-      "total_return": 6.746768,
-      "cagr": 0.289279,
-      "vol": 0.803456,
-      "sharpe": 0.722615,
-      "sortino": 0.997349,
+      "final_multiple": 7.740147,
+      "total_return": 6.740147,
+      "cagr": 0.289031,
+      "vol": 0.80332,
+      "sharpe": 0.72236,
+      "sortino": 0.996907,
       "max_dd": -0.793512,
-      "calmar": 0.364556,
+      "calmar": 0.364243,
       "time_in_market": 0.99966,
       "avg_exposure": 0.99966,
       "trades": 1,
-      "trades_per_year": 0.124108,
+      "trades_per_year": 0.124066,
       "cost_drag": 0.01,
       "worst_day": -0.423472
      }
@@ -12335,42 +12335,42 @@
     },
     "holdout": {
      "start": "2024-10-16",
-     "end": "2026-11-30",
+     "end": "2026-12-01",
      "strategy": {
       "start": "2024-10-16",
-      "end": "2026-11-30",
-      "years": 2.12,
+      "end": "2026-12-01",
+      "years": 2.13,
       "final_multiple": 1.058335,
       "total_return": 0.058335,
-      "cagr": 0.027045,
-      "vol": 0.359433,
-      "sharpe": 0.251952,
-      "sortino": 0.269906,
+      "cagr": 0.02701,
+      "vol": 0.359202,
+      "sharpe": 0.25179,
+      "sortino": 0.269559,
       "max_dd": -0.350058,
-      "calmar": 0.07726,
-      "time_in_market": 0.505155,
-      "avg_exposure": 0.356284,
+      "calmar": 0.077159,
+      "time_in_market": 0.504505,
+      "avg_exposure": 0.355826,
       "trades": 35,
-      "trades_per_year": 16.473905,
+      "trades_per_year": 16.452703,
       "cost_drag": 0.124134,
       "worst_day": -0.120421
      },
      "buy_hold": {
       "start": "2024-10-16",
-      "end": "2026-11-30",
-      "years": 2.12,
-      "final_multiple": 0.630555,
-      "total_return": -0.369445,
-      "cagr": -0.195116,
-      "vol": 0.687018,
-      "sharpe": 0.024404,
-      "sortino": 0.036975,
+      "end": "2026-12-01",
+      "years": 2.13,
+      "final_multiple": 0.630016,
+      "total_return": -0.369984,
+      "cagr": -0.195215,
+      "vol": 0.686575,
+      "sharpe": 0.023804,
+      "sortino": 0.03604,
       "max_dd": -0.676112,
-      "calmar": -0.288586,
-      "time_in_market": 0.998711,
-      "avg_exposure": 0.998711,
+      "calmar": -0.288732,
+      "time_in_market": 0.998713,
+      "avg_exposure": 0.998713,
       "trades": 1,
-      "trades_per_year": 0.470683,
+      "trades_per_year": 0.470077,
       "cost_drag": 0.01,
       "worst_day": -0.150138
      }
@@ -13359,7 +13359,7 @@
      "2026-11-22",
      "2026-11-25",
      "2026-11-28",
-     "2026-11-30"
+     "2026-12-01"
     ],
     "strategy": [
      100.0,
@@ -15327,7 +15327,7 @@
      801.6943,
      787.5771,
      766.7191,
-     774.6768
+     774.0147
     ]
    },
    "drawdown": {
@@ -17297,42 +17297,42 @@
      -64.38,
      -65.0,
      -65.93,
-     -65.58
+     -65.61
     ]
    },
    "cost_sensitivity": [
     {
      "cost": 0.005,
-     "cagr": 0.512516,
-     "sharpe": 1.098129,
+     "cagr": 0.512304,
+     "sharpe": 1.097942,
      "max_dd": -0.440877,
      "final_multiple": 28.04994
     },
     {
      "cost": 0.01,
-     "cagr": 0.473272,
-     "sharpe": 1.043263,
+     "cagr": 0.473078,
+     "sharpe": 1.043085,
      "max_dd": -0.467425,
      "final_multiple": 22.695492
     },
     {
      "cost": 0.015,
-     "cagr": 0.434961,
-     "sharpe": 0.988211,
+     "cagr": 0.434785,
+     "sharpe": 0.988043,
      "max_dd": -0.493316,
      "final_multiple": 18.35433
     },
     {
      "cost": 0.02,
-     "cagr": 0.397562,
-     "sharpe": 0.933016,
+     "cagr": 0.397403,
+     "sharpe": 0.932857,
      "max_dd": -0.51801,
      "final_multiple": 14.836365
     },
     {
      "cost": 0.03,
-     "cagr": 0.325423,
-     "sharpe": 0.822359,
+     "cagr": 0.325296,
+     "sharpe": 0.822219,
      "max_dd": -0.564014,
      "final_multiple": 9.679891
     }
@@ -17340,20 +17340,20 @@
    "lag_sensitivity": [
     {
      "lag_days": 1,
-     "cagr": 0.473272,
-     "sharpe": 1.043263,
+     "cagr": 0.473078,
+     "sharpe": 1.043085,
      "max_dd": -0.467425
     },
     {
      "lag_days": 2,
-     "cagr": 0.447754,
-     "sharpe": 1.005747,
+     "cagr": 0.447572,
+     "sharpe": 1.005576,
      "max_dd": -0.515898
     },
     {
      "lag_days": 3,
-     "cagr": 0.456677,
-     "sharpe": 1.016873,
+     "cagr": 0.456491,
+     "sharpe": 1.0167,
      "max_dd": -0.49152
     }
    ],
@@ -17372,26 +17372,26 @@
     ],
     "cagr": [
      [
-      0.34164,
-      0.416325,
-      0.384547
+      0.341507,
+      0.416158,
+      0.384394
      ],
      [
-      0.392306,
-      0.473272,
-      0.450348
+      0.392149,
+      0.473078,
+      0.450165
      ],
      [
-      0.339212,
-      0.430506,
-      0.415795
+      0.339079,
+      0.430332,
+      0.415628
      ]
     ],
     "current": [
      "middels",
      "middels"
     ],
-    "buy_hold_cagr": 0.289279
+    "buy_hold_cagr": 0.289031
    },
    "yearly": [
     {
@@ -17445,13 +17445,13 @@
     {
      "year": 2026,
      "strategy": -0.131378,
-     "buy_hold": -0.439483,
+     "buy_hold": -0.439962,
      "partial": true
     }
    ],
    "years_beaten": 3,
    "years_total": 7,
-   "prob_beats": 0.584
+   "prob_beats": 0.5845
   },
   {
    "symbol": "SOL-USD",
@@ -17472,44 +17472,44 @@
     "Signalet sjekkes bare ved døgnslutt søndag (00:00 UTC natt til mandag); resten av uken beholdes posisjonen."
    ],
    "data_start": "2020-04-10",
-   "data_end": "2026-11-30",
+   "data_end": "2026-12-01",
    "eval_start": "2021-04-11",
    "metrics": {
     "strategy": {
      "start": "2021-04-11",
-     "end": "2026-11-30",
+     "end": "2026-12-01",
      "years": 5.64,
      "final_multiple": 5.319146,
      "total_return": 4.319146,
-     "cagr": 0.344919,
-     "vol": 0.679171,
-     "sharpe": 0.772694,
-     "sortino": 0.880757,
+     "cagr": 0.344725,
+     "vol": 0.679006,
+     "sharpe": 0.772506,
+     "sortino": 0.880329,
      "max_dd": -0.722237,
-     "calmar": 0.47757,
-     "time_in_market": 0.547087,
-     "avg_exposure": 0.413075,
+     "calmar": 0.477302,
+     "time_in_market": 0.546822,
+     "avg_exposure": 0.412875,
      "trades": 76,
-     "trades_per_year": 13.475243,
+     "trades_per_year": 13.468705,
      "cost_drag": 0.250295,
      "worst_day": -0.372088
     },
     "buy_hold": {
      "start": "2021-04-11",
-     "end": "2026-11-30",
+     "end": "2026-12-01",
      "years": 5.64,
-     "final_multiple": 2.568558,
-     "total_return": 1.568558,
-     "cagr": 0.182062,
-     "vol": 1.019102,
-     "sharpe": 0.675713,
-     "sortino": 1.031195,
+     "final_multiple": 2.566523,
+     "total_return": 1.566523,
+     "cagr": 0.1818,
+     "vol": 1.018855,
+     "sharpe": 0.675411,
+     "sortino": 1.030517,
      "max_dd": -0.962725,
-     "calmar": 0.189111,
+     "calmar": 0.188839,
      "time_in_market": 0.999515,
      "avg_exposure": 0.999515,
      "trades": 1,
-     "trades_per_year": 0.177306,
+     "trades_per_year": 0.17722,
      "cost_drag": 0.01,
      "worst_day": -0.422809
     }
@@ -17517,42 +17517,42 @@
    "periods": {
     "full": {
      "start": "2021-04-11",
-     "end": "2026-11-30",
+     "end": "2026-12-01",
      "strategy": {
       "start": "2021-04-11",
-      "end": "2026-11-30",
+      "end": "2026-12-01",
       "years": 5.64,
       "final_multiple": 5.319146,
       "total_return": 4.319146,
-      "cagr": 0.344919,
-      "vol": 0.679171,
-      "sharpe": 0.772694,
-      "sortino": 0.880757,
+      "cagr": 0.344725,
+      "vol": 0.679006,
+      "sharpe": 0.772506,
+      "sortino": 0.880329,
       "max_dd": -0.722237,
-      "calmar": 0.47757,
-      "time_in_market": 0.547087,
-      "avg_exposure": 0.413075,
+      "calmar": 0.477302,
+      "time_in_market": 0.546822,
+      "avg_exposure": 0.412875,
       "trades": 76,
-      "trades_per_year": 13.475243,
+      "trades_per_year": 13.468705,
       "cost_drag": 0.250295,
       "worst_day": -0.372088
      },
      "buy_hold": {
       "start": "2021-04-11",
-      "end": "2026-11-30",
+      "end": "2026-12-01",
       "years": 5.64,
-      "final_multiple": 2.568558,
-      "total_return": 1.568558,
-      "cagr": 0.182062,
-      "vol": 1.019102,
-      "sharpe": 0.675713,
-      "sortino": 1.031195,
+      "final_multiple": 2.566523,
+      "total_return": 1.566523,
+      "cagr": 0.1818,
+      "vol": 1.018855,
+      "sharpe": 0.675411,
+      "sortino": 1.030517,
       "max_dd": -0.962725,
-      "calmar": 0.189111,
+      "calmar": 0.188839,
       "time_in_market": 0.999515,
       "avg_exposure": 0.999515,
       "trades": 1,
-      "trades_per_year": 0.177306,
+      "trades_per_year": 0.17722,
       "cost_drag": 0.01,
       "worst_day": -0.422809
      }
@@ -17601,42 +17601,42 @@
     },
     "holdout": {
      "start": "2024-10-16",
-     "end": "2026-11-30",
+     "end": "2026-12-01",
      "strategy": {
       "start": "2024-10-16",
-      "end": "2026-11-30",
-      "years": 2.12,
+      "end": "2026-12-01",
+      "years": 2.13,
       "final_multiple": 0.702815,
       "total_return": -0.297185,
-      "cagr": -0.152947,
-      "vol": 0.428338,
-      "sharpe": -0.173997,
-      "sortino": -0.170302,
+      "cagr": -0.152766,
+      "vol": 0.428062,
+      "sharpe": -0.173885,
+      "sortino": -0.170083,
       "max_dd": -0.42368,
-      "calmar": -0.360996,
-      "time_in_market": 0.44201,
-      "avg_exposure": 0.338235,
+      "calmar": -0.360569,
+      "time_in_market": 0.441441,
+      "avg_exposure": 0.337799,
       "trades": 23,
-      "trades_per_year": 10.825709,
+      "trades_per_year": 10.811776,
       "cost_drag": 0.085745,
       "worst_day": -0.146283
      },
      "buy_hold": {
       "start": "2024-10-16",
-      "end": "2026-11-30",
-      "years": 2.12,
-      "final_multiple": 0.465167,
-      "total_return": -0.534833,
-      "cagr": -0.302492,
-      "vol": 0.756638,
-      "sharpe": -0.098927,
-      "sortino": -0.153202,
+      "end": "2026-12-01",
+      "years": 2.13,
+      "final_multiple": 0.464799,
+      "total_return": -0.535201,
+      "cagr": -0.302428,
+      "vol": 0.75615,
+      "sharpe": -0.099356,
+      "sortino": -0.153742,
       "max_dd": -0.762516,
-      "calmar": -0.396702,
-      "time_in_market": 0.998711,
-      "avg_exposure": 0.998711,
+      "calmar": -0.396619,
+      "time_in_market": 0.998713,
+      "avg_exposure": 0.998713,
       "trades": 1,
-      "trades_per_year": 0.470683,
+      "trades_per_year": 0.470077,
       "cost_drag": 0.01,
       "worst_day": -0.204344
      }
@@ -18331,7 +18331,7 @@
      "2026-11-23",
      "2026-11-26",
      "2026-11-29",
-     "2026-11-30"
+     "2026-12-01"
     ],
     "strategy": [
      99.0,
@@ -19711,7 +19711,7 @@
      255.1277,
      251.4095,
      252.8646,
-     256.8558
+     256.6523
     ]
    },
    "drawdown": {
@@ -21093,42 +21093,42 @@
      -72.51,
      -72.91,
      -72.76,
-     -72.33
+     -72.35
     ]
    },
    "cost_sensitivity": [
     {
      "cost": 0.005,
-     "cagr": 0.375204,
-     "sharpe": 0.805524,
+     "cagr": 0.374991,
+     "sharpe": 0.805328,
      "max_dd": -0.708811,
      "final_multiple": 6.03096
     },
     {
      "cost": 0.01,
-     "cagr": 0.344919,
-     "sharpe": 0.772694,
+     "cagr": 0.344725,
+     "sharpe": 0.772506,
      "max_dd": -0.722237,
      "final_multiple": 5.319146
     },
     {
      "cost": 0.015,
-     "cagr": 0.31523,
-     "sharpe": 0.739809,
+     "cagr": 0.315056,
+     "sharpe": 0.739629,
      "max_dd": -0.735071,
      "final_multiple": 4.689939
     },
     {
      "cost": 0.02,
-     "cagr": 0.286129,
-     "sharpe": 0.706879,
+     "cagr": 0.285972,
+     "sharpe": 0.706708,
      "max_dd": -0.747338,
      "final_multiple": 4.133916
     },
     {
      "cost": 0.03,
-     "cagr": 0.229644,
-     "sharpe": 0.640931,
+     "cagr": 0.229521,
+     "sharpe": 0.640776,
      "max_dd": -0.770267,
      "final_multiple": 3.208886
     }
@@ -21136,20 +21136,20 @@
    "lag_sensitivity": [
     {
      "lag_days": 1,
-     "cagr": 0.344919,
-     "sharpe": 0.772694,
+     "cagr": 0.344725,
+     "sharpe": 0.772506,
      "max_dd": -0.722237
     },
     {
      "lag_days": 2,
-     "cagr": 0.282378,
-     "sharpe": 0.702679,
+     "cagr": 0.282223,
+     "sharpe": 0.702508,
      "max_dd": -0.749636
     },
     {
      "lag_days": 3,
-     "cagr": 0.276765,
-     "sharpe": 0.696276,
+     "cagr": 0.276614,
+     "sharpe": 0.696106,
      "max_dd": -0.717846
     }
    ],
@@ -21168,26 +21168,26 @@
     ],
     "cagr": [
      [
-      0.265325,
-      0.289206,
-      0.242104
+      0.26518,
+      0.289047,
+      0.241973
      ],
      [
-      0.266906,
-      0.300002,
-      0.284143
+      0.26676,
+      0.299836,
+      0.283987
      ],
      [
-      0.340461,
-      0.386939,
-      0.344919
+      0.34027,
+      0.386718,
+      0.344725
      ]
     ],
     "current": [
      "lang",
      "lang"
     ],
-    "buy_hold_cagr": 0.182062
+    "buy_hold_cagr": 0.1818
    },
    "yearly": [
     {
@@ -21223,13 +21223,13 @@
     {
      "year": 2026,
      "strategy": -0.096886,
-     "buy_hold": -0.417844,
+     "buy_hold": -0.418305,
      "partial": true
     }
    ],
    "years_beaten": 2,
    "years_total": 4,
-   "prob_beats": 0.623
+   "prob_beats": 0.6225
   }
  ],
  "search": {
