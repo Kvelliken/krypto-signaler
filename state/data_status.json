@@ -1,9 +1,9 @@
 [
   {
     "symbol": "BTC-USD",
-    "rows": 4470,
+    "rows": 4471,
     "first_date": "2014-09-17",
-    "last_date": "2026-12-12",
+    "last_date": "2026-12-13",
     "sources": [
       "yahoo"
     ],
@@ -14,9 +14,9 @@
   },
   {
     "symbol": "ETH-USD",
-    "rows": 3321,
+    "rows": 3322,
     "first_date": "2017-11-09",
-    "last_date": "2026-12-12",
+    "last_date": "2026-12-13",
     "sources": [
       "yahoo"
     ],
@@ -27,9 +27,9 @@
   },
   {
     "symbol": "SOL-USD",
-    "rows": 2438,
+    "rows": 2439,
     "first_date": "2020-04-10",
-    "last_date": "2026-12-12",
+    "last_date": "2026-12-13",
     "sources": [
       "yahoo"
     ],
