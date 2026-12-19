@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 05:47 UTC",
-  "data_date": "2026-12-17",
+  "updated": "2026-12-19 05:38 UTC",
+  "data_date": "2026-12-18",
   "strategies": {
     "BTC": {
       "type": "sma_band",
