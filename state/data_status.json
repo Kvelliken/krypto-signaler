@@ -1,12 +1,11 @@
 [
   {
     "symbol": "BTC-USD",
-    "rows": 4488,
+    "rows": 4489,
     "first_date": "2014-09-17",
-    "last_date": "2026-12-30",
+    "last_date": "2026-12-31",
     "sources": [
-      "yahoo",
-      "coinbase"
+      "yahoo"
     ],
     "stale_days": 0,
     "missing_days": 0,
@@ -15,12 +14,11 @@
   },
   {
     "symbol": "ETH-USD",
-    "rows": 3339,
+    "rows": 3340,
     "first_date": "2017-11-09",
-    "last_date": "2026-12-30",
+    "last_date": "2026-12-31",
     "sources": [
-      "yahoo",
-      "coinbase"
+      "yahoo"
     ],
     "stale_days": 0,
     "missing_days": 0,
@@ -29,12 +27,11 @@
   },
   {
     "symbol": "SOL-USD",
-    "rows": 2456,
+    "rows": 2457,
     "first_date": "2020-04-10",
-    "last_date": "2026-12-30",
+    "last_date": "2026-12-31",
     "sources": [
-      "yahoo",
-      "coinbase"
+      "yahoo"
     ],
     "stale_days": 0,
     "missing_days": 0,
