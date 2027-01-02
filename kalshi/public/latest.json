@@ -1,189 +1,197 @@
 {
- "ts": "2027-01-01T04:01:00Z",
- "spot": 49159.04,
+ "ts": "2027-01-02T03:41:00Z",
+ "spot": 47257.32,
  "week": {
-  "event": "KXBTCD-27JAN0117",
-  "close": "2027-01-01T22:00:00Z",
+  "event": "KXBTCD-27JAN0817",
+  "close": "2027-01-08T22:00:00Z",
   "curve": [
    [
-    37500,
-    0.995
-   ],
-   [
-    38000,
-    0.995
-   ],
-   [
-    38500,
-    0.995
-   ],
-   [
-    39000,
-    0.995
-   ],
-   [
-    39500,
-    0.995
-   ],
-   [
-    40000,
-    0.995
-   ],
-   [
-    40500,
-    0.995
-   ],
-   [
-    41000,
-    0.995
-   ],
-   [
-    41500,
-    0.995
-   ],
-   [
-    42000,
-    0.995
-   ],
-   [
-    42500,
-    0.995
-   ],
-   [
-    43000,
-    0.995
-   ],
-   [
-    43500,
-    0.995
-   ],
-   [
-    44000,
-    0.995
-   ],
-   [
-    44500,
-    0.995
-   ],
-   [
-    45000,
-    0.995
-   ],
-   [
-    45500,
-    0.995
-   ],
-   [
-    46000,
-    0.995
-   ],
-   [
-    46500,
+    36500,
     0.985
    ],
    [
-    47000,
+    37000,
+    0.985
+   ],
+   [
+    37500,
+    0.98
+   ],
+   [
+    38000,
     0.975
    ],
    [
-    47500,
+    38500,
+    0.975
+   ],
+   [
+    39000,
+    0.965
+   ],
+   [
+    39500,
+    0.965
+   ],
+   [
+    40000,
+    0.955
+   ],
+   [
+    40500,
+    0.945
+   ],
+   [
+    41000,
     0.935
    ],
    [
+    41500,
+    0.925
+   ],
+   [
+    42000,
+    0.915
+   ],
+   [
+    42500,
+    0.895
+   ],
+   [
+    43000,
+    0.875
+   ],
+   [
+    43500,
+    0.845
+   ],
+   [
+    44000,
+    0.815
+   ],
+   [
+    44500,
+    0.785
+   ],
+   [
+    45000,
+    0.745
+   ],
+   [
+    45500,
+    0.695
+   ],
+   [
+    46000,
+    0.655
+   ],
+   [
+    46500,
+    0.595
+   ],
+   [
+    47000,
+    0.545
+   ],
+   [
+    47500,
+    0.485
+   ],
+   [
     48000,
-    0.855
+    0.435
    ],
    [
     48500,
-    0.735
+    0.375
    ],
    [
     49000,
-    0.565
+    0.315
    ],
    [
     49500,
-    0.395
+    0.265
    ],
    [
     50000,
-    0.235
+    0.225
    ],
    [
     50500,
-    0.145
+    0.185
    ],
    [
     51000,
-    0.085
+    0.155
    ],
    [
     51500,
-    0.035
+    0.135
    ],
    [
     52000,
-    0.015
+    0.105
    ],
    [
     52500,
-    0.015
+    0.085
    ],
    [
     53000,
-    0.005
+    0.075
    ],
    [
     53500,
-    0.005
+    0.055
    ],
    [
     54000,
-    0.005
+    0.045
    ],
    [
     54500,
-    0.005
+    0.035
    ],
    [
     55000,
-    0.005
+    0.035
    ],
    [
     55500,
-    0.005
+    0.025
    ],
    [
     56000,
-    0.005
+    0.02
    ],
    [
     56500,
-    0.005
+    0.02
    ],
    [
     57000,
-    0.005
+    0.015
    ],
    [
     57500,
-    0.005
+    0.01
    ],
    [
     58000,
-    0.005
+    0.01
    ],
    [
     58500,
-    0.005
+    0.01
    ],
    [
     59000,
-    0.005
+    0.01
    ],
    [
     59500,
-    0.005
+    0.01
    ],
    [
     60000,
@@ -196,14 +204,6 @@
    [
     61000,
     0.005
-   ],
-   [
-    61500,
-    0.005
-   ],
-   [
-    62000,
-    0.005
    ]
   ]
  },
@@ -212,321 +212,421 @@
    "serie": "KXBTCMINMON",
    "retning": "ned",
    "horisont": "måned",
+   "niva": 45000,
+   "frist": "2027-02-01",
+   "avstand": -0.0478,
+   "marked": 0.755,
+   "modell": 0.7688
+  },
+  {
+   "serie": "KXBTCMINMON",
+   "retning": "ned",
+   "horisont": "måned",
+   "niva": 42500,
+   "frist": "2027-02-01",
+   "avstand": -0.1007,
+   "marked": 0.535,
+   "modell": 0.5241
+  },
+  {
+   "serie": "KXBTCMINMON",
+   "retning": "ned",
+   "horisont": "måned",
    "niva": 40000,
-   "frist": "2027-01-01",
-   "avstand": -0.1863,
-   "marked": 0.005,
-   "modell": 0.0
+   "frist": "2027-02-01",
+   "avstand": -0.1536,
+   "marked": 0.36,
+   "modell": 0.3168
   },
   {
    "serie": "KXBTCMINMON",
    "retning": "ned",
    "horisont": "måned",
    "niva": 37500,
-   "frist": "2027-01-01",
-   "avstand": -0.2372,
-   "marked": 0.005,
-   "modell": 0.0
+   "frist": "2027-02-01",
+   "avstand": -0.2065,
+   "marked": 0.24,
+   "modell": 0.165
   },
   {
    "serie": "KXBTCMINMON",
    "retning": "ned",
    "horisont": "måned",
    "niva": 35000,
-   "frist": "2027-01-01",
-   "avstand": -0.288,
-   "marked": 0.005,
-   "modell": 0.0
+   "frist": "2027-02-01",
+   "avstand": -0.2594,
+   "marked": 0.16,
+   "modell": 0.0714
   },
   {
    "serie": "KXBTCMINMON",
    "retning": "ned",
    "horisont": "måned",
    "niva": 32500,
-   "frist": "2027-01-01",
-   "avstand": -0.3389,
-   "marked": 0.01,
-   "modell": 0.0
+   "frist": "2027-02-01",
+   "avstand": -0.3123,
+   "marked": 0.09,
+   "modell": 0.0246
   },
   {
    "serie": "KXBTCMINMON",
    "retning": "ned",
    "horisont": "måned",
    "niva": 30000,
-   "frist": "2027-01-01",
-   "avstand": -0.3897,
-   "marked": 0.005,
-   "modell": 0.0
+   "frist": "2027-02-01",
+   "avstand": -0.3652,
+   "marked": 0.055,
+   "modell": 0.0064
   },
   {
    "serie": "KXBTCMINMON",
    "retning": "ned",
    "horisont": "måned",
    "niva": 27500,
-   "frist": "2027-01-01",
-   "avstand": -0.4406,
-   "marked": 0.005,
-   "modell": 0.0
+   "frist": "2027-02-01",
+   "avstand": -0.4181,
+   "marked": 0.035,
+   "modell": 0.0012
   },
   {
-   "serie": "KXBTCMINMON",
-   "retning": "ned",
+   "serie": "KXBTCMAXMON",
+   "retning": "opp",
    "horisont": "måned",
-   "niva": 25000,
-   "frist": "2027-01-01",
-   "avstand": -0.4914,
-   "marked": 0.01,
-   "modell": 0.0
+   "niva": 50000,
+   "frist": "2027-02-01",
+   "avstand": 0.058,
+   "marked": 0.715,
+   "modell": 0.7348
   },
   {
-   "serie": "KXBTCMINMON",
-   "retning": "ned",
+   "serie": "KXBTCMAXMON",
+   "retning": "opp",
    "horisont": "måned",
-   "niva": 22500,
-   "frist": "2027-01-01",
-   "avstand": -0.5423,
-   "marked": 0.005,
-   "modell": 0.0
+   "niva": 52500,
+   "frist": "2027-02-01",
+   "avstand": 0.1109,
+   "marked": 0.49,
+   "modell": 0.5276
   },
   {
-   "serie": "KXBTCMINMON",
-   "retning": "ned",
+   "serie": "KXBTCMAXMON",
+   "retning": "opp",
    "horisont": "måned",
-   "niva": 20000,
-   "frist": "2027-01-01",
-   "avstand": -0.5932,
-   "marked": 0.005,
-   "modell": 0.0
+   "niva": 55000,
+   "frist": "2027-02-01",
+   "avstand": 0.1638,
+   "marked": 0.32,
+   "modell": 0.3623
   },
   {
-   "serie": "KXBTCMINMON",
-   "retning": "ned",
+   "serie": "KXBTCMAXMON",
+   "retning": "opp",
    "horisont": "måned",
-   "niva": 17500,
-   "frist": "2027-01-01",
-   "avstand": -0.644,
-   "marked": 0.005,
-   "modell": 0.0
+   "niva": 57500,
+   "frist": "2027-02-01",
+   "avstand": 0.2167,
+   "marked": 0.205,
+   "modell": 0.2388
+  },
+  {
+   "serie": "KXBTCMAXMON",
+   "retning": "opp",
+   "horisont": "måned",
+   "niva": 60000,
+   "frist": "2027-02-01",
+   "avstand": 0.2696,
+   "marked": 0.11,
+   "modell": 0.1517
+  },
+  {
+   "serie": "KXBTCMAXMON",
+   "retning": "opp",
+   "horisont": "måned",
+   "niva": 62500,
+   "frist": "2027-02-01",
+   "avstand": 0.3225,
+   "marked": 0.06,
+   "modell": 0.0932
   },
   {
    "serie": "KXBTCMAXMON",
    "retning": "opp",
    "horisont": "måned",
    "niva": 65000,
-   "frist": "2027-01-01",
-   "avstand": 0.3222,
-   "marked": 0.005,
-   "modell": 0.0
+   "frist": "2027-02-01",
+   "avstand": 0.3754,
+   "marked": 0.045,
+   "modell": 0.0556
   },
   {
    "serie": "KXBTCMAXMON",
    "retning": "opp",
    "horisont": "måned",
    "niva": 67500,
-   "frist": "2027-01-01",
-   "avstand": 0.3731,
-   "marked": 0.005,
-   "modell": 0.0
+   "frist": "2027-02-01",
+   "avstand": 0.4284,
+   "marked": 0.02,
+   "modell": 0.0323
   },
   {
-   "serie": "KXBTCMAXMON",
-   "retning": "opp",
-   "horisont": "måned",
-   "niva": 70000,
-   "frist": "2027-01-01",
-   "avstand": 0.4239,
-   "marked": 0.005,
-   "modell": 0.0
+   "serie": "KXBTCMINY",
+   "retning": "ned",
+   "horisont": "år",
+   "niva": 45000,
+   "frist": "2028-01-01",
+   "avstand": -0.0478,
+   "marked": 0.92,
+   "modell": 0.9327
   },
   {
-   "serie": "KXBTCMAXMON",
-   "retning": "opp",
-   "horisont": "måned",
-   "niva": 72500,
-   "frist": "2027-01-01",
-   "avstand": 0.4748,
-   "marked": 0.005,
-   "modell": 0.0
-  },
-  {
-   "serie": "KXBTCMAXMON",
-   "retning": "opp",
-   "horisont": "måned",
-   "niva": 75000,
-   "frist": "2027-01-01",
-   "avstand": 0.5257,
-   "marked": 0.005,
-   "modell": 0.0
-  },
-  {
-   "serie": "KXBTCMAXMON",
-   "retning": "opp",
-   "horisont": "måned",
-   "niva": 77500,
-   "frist": "2027-01-01",
-   "avstand": 0.5765,
-   "marked": 0.005,
-   "modell": 0.0
-  },
-  {
-   "serie": "KXBTCMAXMON",
-   "retning": "opp",
-   "horisont": "måned",
-   "niva": 80000,
-   "frist": "2027-01-01",
-   "avstand": 0.6274,
-   "marked": 0.005,
-   "modell": 0.0
-  },
-  {
-   "serie": "KXBTCMAXMON",
-   "retning": "opp",
-   "horisont": "måned",
-   "niva": 82500,
-   "frist": "2027-01-01",
-   "avstand": 0.6782,
-   "marked": 0.005,
-   "modell": 0.0
+   "serie": "KXBTCMINY",
+   "retning": "ned",
+   "horisont": "år",
+   "niva": 42500,
+   "frist": "2028-01-01",
+   "avstand": -0.1007,
+   "marked": 0.855,
+   "modell": 0.8548
   },
   {
    "serie": "KXBTCMINY",
    "retning": "ned",
    "horisont": "år",
    "niva": 40000,
-   "frist": "2027-01-01",
-   "avstand": -0.1863,
-   "marked": 0.005,
-   "modell": 0.0
+   "frist": "2028-01-01",
+   "avstand": -0.1536,
+   "marked": 0.78,
+   "modell": 0.7736
+  },
+  {
+   "serie": "KXBTCMINY",
+   "retning": "ned",
+   "horisont": "år",
+   "niva": 37500,
+   "frist": "2028-01-01",
+   "avstand": -0.2065,
+   "marked": 0.67,
+   "modell": 0.6899
   },
   {
    "serie": "KXBTCMINY",
    "retning": "ned",
    "horisont": "år",
    "niva": 35000,
-   "frist": "2027-01-01",
-   "avstand": -0.288,
-   "marked": 0.005,
-   "modell": 0.0
+   "frist": "2028-01-01",
+   "avstand": -0.2594,
+   "marked": 0.635,
+   "modell": 0.6045
+  },
+  {
+   "serie": "KXBTCMINY",
+   "retning": "ned",
+   "horisont": "år",
+   "niva": 32500,
+   "frist": "2028-01-01",
+   "avstand": -0.3123,
+   "marked": 0.525,
+   "modell": 0.5184
   },
   {
    "serie": "KXBTCMINY",
    "retning": "ned",
    "horisont": "år",
    "niva": 30000,
-   "frist": "2027-01-01",
-   "avstand": -0.3897,
-   "marked": 0.005,
-   "modell": 0.0
+   "frist": "2028-01-01",
+   "avstand": -0.3652,
+   "marked": 0.41,
+   "modell": 0.4331
   },
   {
    "serie": "KXBTCMINY",
    "retning": "ned",
    "horisont": "år",
-   "niva": 25000,
-   "frist": "2027-01-01",
-   "avstand": -0.4914,
-   "marked": 0.005,
-   "modell": 0.0
-  },
-  {
-   "serie": "KXBTCMINY",
-   "retning": "ned",
-   "horisont": "år",
-   "niva": 20000,
-   "frist": "2027-01-01",
-   "avstand": -0.5932,
-   "marked": 0.005,
-   "modell": 0.0
-  },
-  {
-   "serie": "KXBTCMINY",
-   "retning": "ned",
-   "horisont": "år",
-   "niva": 15000,
-   "frist": "2027-01-01",
-   "avstand": -0.6949,
-   "marked": 0.005,
-   "modell": 0.0
-  },
-  {
-   "serie": "KXBTCMINY",
-   "retning": "ned",
-   "horisont": "år",
-   "niva": 10000,
-   "frist": "2027-01-01",
-   "avstand": -0.7966,
-   "marked": 0.005,
-   "modell": 0.0
+   "niva": 27500,
+   "frist": "2028-01-01",
+   "avstand": -0.4181,
+   "marked": 0.325,
+   "modell": 0.3503
   },
   {
    "serie": "KXBTCMAXY",
    "retning": "opp",
    "horisont": "år",
-   "niva": 100000,
-   "frist": "2027-01-01",
-   "avstand": 1.0342,
-   "marked": 0.005,
-   "modell": 0.0
+   "niva": 50000,
+   "frist": "2028-01-01",
+   "avstand": 0.058,
+   "marked": 0.945,
+   "modell": 0.9225
   },
   {
    "serie": "KXBTCMAXY",
    "retning": "opp",
    "horisont": "år",
-   "niva": 110000,
-   "frist": "2027-01-01",
-   "avstand": 1.2376,
-   "marked": 0.005,
-   "modell": 0.0
+   "niva": 52500,
+   "frist": "2028-01-01",
+   "avstand": 0.1109,
+   "marked": 0.875,
+   "modell": 0.856
   },
   {
    "serie": "KXBTCMAXY",
    "retning": "opp",
    "horisont": "år",
-   "niva": 120000,
-   "frist": "2027-01-01",
-   "avstand": 1.4411,
-   "marked": 0.005,
-   "modell": 0.0
+   "niva": 55000,
+   "frist": "2028-01-01",
+   "avstand": 0.1638,
+   "marked": 0.795,
+   "modell": 0.7935
   },
   {
    "serie": "KXBTCMAXY",
    "retning": "opp",
    "horisont": "år",
-   "niva": 130000,
-   "frist": "2027-01-01",
-   "avstand": 1.6445,
-   "marked": 0.005,
-   "modell": 0.0
+   "niva": 57500,
+   "frist": "2028-01-01",
+   "avstand": 0.2167,
+   "marked": 0.675,
+   "modell": 0.735
   },
   {
    "serie": "KXBTCMAXY",
    "retning": "opp",
    "horisont": "år",
-   "niva": 140000,
-   "frist": "2027-01-01",
-   "avstand": 1.8479,
-   "marked": 0.005,
-   "modell": 0.0
+   "niva": 60000,
+   "frist": "2028-01-01",
+   "avstand": 0.2696,
+   "marked": 0.68,
+   "modell": 0.6804
   },
   {
    "serie": "KXBTCMAXY",
    "retning": "opp",
    "horisont": "år",
-   "niva": 150000,
-   "frist": "2027-01-01",
-   "avstand": 2.0513,
-   "marked": 0.005,
-   "modell": 0.0
+   "niva": 62500,
+   "frist": "2028-01-01",
+   "avstand": 0.3225,
+   "marked": 0.58,
+   "modell": 0.6296
   },
   {
    "serie": "KXBTCMAXY",
    "retning": "opp",
    "horisont": "år",
-   "niva": 200000,
-   "frist": "2027-01-01",
-   "avstand": 3.0684,
-   "marked": 0.005,
-   "modell": 0.0
+   "niva": 65000,
+   "frist": "2028-01-01",
+   "avstand": 0.3754,
+   "marked": 0.535,
+   "modell": 0.5824
+  },
+  {
+   "serie": "KXBTCMAXY",
+   "retning": "opp",
+   "horisont": "år",
+   "niva": 67500,
+   "frist": "2028-01-01",
+   "avstand": 0.4284,
+   "marked": 0.485,
+   "modell": 0.5385
+  },
+  {
+   "serie": "KXBTCMAXY",
+   "retning": "opp",
+   "horisont": "år",
+   "niva": 70000,
+   "frist": "2028-01-01",
+   "avstand": 0.4813,
+   "marked": 0.485,
+   "modell": 0.4979
+  },
+  {
+   "serie": "KXBTCMAXY",
+   "retning": "opp",
+   "horisont": "år",
+   "niva": 72500,
+   "frist": "2028-01-01",
+   "avstand": 0.5342,
+   "marked": 0.435,
+   "modell": 0.4603
+  },
+  {
+   "serie": "KXBTCMAXY",
+   "retning": "opp",
+   "horisont": "år",
+   "niva": 75000,
+   "frist": "2028-01-01",
+   "avstand": 0.5871,
+   "marked": 0.395,
+   "modell": 0.4256
+  },
+  {
+   "serie": "KXBTCMAXY",
+   "retning": "opp",
+   "horisont": "år",
+   "niva": 77500,
+   "frist": "2028-01-01",
+   "avstand": 0.64,
+   "marked": 0.365,
+   "modell": 0.3934
+  },
+  {
+   "serie": "KXBTCMAXY",
+   "retning": "opp",
+   "horisont": "år",
+   "niva": 80000,
+   "frist": "2028-01-01",
+   "avstand": 0.6929,
+   "marked": 0.33,
+   "modell": 0.3638
+  },
+  {
+   "serie": "KXBTCMAXY",
+   "retning": "opp",
+   "horisont": "år",
+   "niva": 82500,
+   "frist": "2028-01-01",
+   "avstand": 0.7458,
+   "marked": 0.31,
+   "modell": 0.3364
+  },
+  {
+   "serie": "KXBTCMAXY",
+   "retning": "opp",
+   "horisont": "år",
+   "niva": 85000,
+   "frist": "2028-01-01",
+   "avstand": 0.7987,
+   "marked": 0.275,
+   "modell": 0.3112
+  },
+  {
+   "serie": "KXBTCMAXY",
+   "retning": "opp",
+   "horisont": "år",
+   "niva": 87500,
+   "frist": "2028-01-01",
+   "avstand": 0.8516,
+   "marked": 0.26,
+   "modell": 0.2879
+  },
+  {
+   "serie": "KXBTCMAXY",
+   "retning": "opp",
+   "horisont": "år",
+   "niva": 90000,
+   "frist": "2028-01-01",
+   "avstand": 0.9045,
+   "marked": 0.22,
+   "modell": 0.2664
+  },
+  {
+   "serie": "KXBTCMAXY",
+   "retning": "opp",
+   "horisont": "år",
+   "niva": 92500,
+   "frist": "2028-01-01",
+   "avstand": 0.9574,
+   "marked": 0.185,
+   "modell": 0.2466
   }
  ]
 }
